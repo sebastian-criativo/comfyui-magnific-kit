@@ -1,0 +1,7 @@
+# Custom nodes essenciais para o setup ComfyUI Magnific-Style
+# Um repositorio por linha (linhas com # sao ignoradas pelos scripts)
+
+https://github.com/ltdrdata/ComfyUI-Manager.git
+https://github.com/ssitu/ComfyUI_UltimateSDUpscale.git
+https://github.com/Fannovel16/comfyui_controlnet_aux.git
+https://github.com/kijai/ComfyUI-KJNodes.git

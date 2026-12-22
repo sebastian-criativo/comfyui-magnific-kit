@@ -1,0 +1,21 @@
+# Ignorar instalacao local, modelos pesados e outputs
+ComfyUI/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.pt
+*.onnx
+*.png
+*.jpg
+*.jpeg
+*.webp
+.env
+.env.*
+iniciar-comfyui.bat
+logs/
+*.log

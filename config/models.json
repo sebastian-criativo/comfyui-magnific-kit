@@ -1,0 +1,42 @@
+{
+  "models": [
+    {
+      "name": "4x-UltraSharp",
+      "category": "upscale_models",
+      "filename": "4x-UltraSharp.pth",
+      "url": "https://huggingface.co/Kim2091/UltraSharp/resolve/main/4x-UltraSharp.pth",
+      "description": "Upscaler fiel e nitido para produtos, logos, texto e base do Ultimate SD Upscale."
+    },
+    {
+      "name": "4x_foolhardy_Remacri",
+      "category": "upscale_models",
+      "filename": "4x_foolhardy_Remacri.pth",
+      "url": "https://huggingface.co/FacehugmanIII/4x_foolhardy_Remacri/resolve/main/4x_foolhardy_Remacri.pth",
+      "description": "Excelente para fotos reais, retratos e textura de pele mais natural."
+    },
+    {
+      "name": "xinsir ControlNet Tile SDXL 1.0",
+      "category": "controlnet",
+      "filename": "xinsir-controlnet-tile-sdxl-1.0.safetensors",
+      "url": "https://huggingface.co/xinsir/controlnet-tile-sdxl-1.0/resolve/main/diffusion_pytorch_model.safetensors",
+      "description": "Mantem estrutura e identidade durante o upscale criativo SDXL (equivalente ao Resemblance do Magnific)."
+    }
+  ],
+  "manual_recommendations": [
+    {
+      "name": "Checkpoint SDXL Realista (escolha um)",
+      "category": "checkpoints",
+      "examples": [
+        "Juggernaut XL (CivitAI / HuggingFace)",
+        "RealVisXL V5.0 (CivitAI / HuggingFace)"
+      ],
+      "note": "Baixe um checkpoint SDXL realista (~6.5 GB) e salve em ComfyUI/models/checkpoints/."
+    },
+    {
+      "name": "SUPIR (opcional, recomendado 16 GB+ VRAM)",
+      "category": "custom_nodes",
+      "repo": "https://github.com/kijai/ComfyUI-SUPIR.git",
+      "note": "Instale via ComfyUI Manager apenas se for rodar em GPU com 16 GB ou mais de VRAM."
+    }
+  ]
+}
